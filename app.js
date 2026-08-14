@@ -2309,11 +2309,3 @@ function renderList() {
     list.appendChild(btn);
   });
 }
-
-// Save a friendly name once so the mentor can greet
-(function askUsernameOnce() {
-  if (!safeGet("mswc_username")) {
-    const u = clean(prompt("What should mentors call you"));
-    if (u) safeSet("mswc_username", u);
-  }
-})();
