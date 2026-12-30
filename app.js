@@ -2317,3 +2317,15 @@ function renderList() {
     if (u) safeSet("mswc_username", u);
   }
 })();
+
+document.addEventListener('keydown', event => {
+  const search = document.getElementById('searchInput');
+  if ((event.metaKey || event.ctrlKey) && event.key.toLowerCase() === 'k') {
+    event.preventDefault();
+    search.focus();
+    search.select();
+  } else if (event.target === search && event.key === 'Escape') {
+    search.value = '';
+    search.dispatchEvent(new Event('input', { bubbles: true }));
+  }
+});

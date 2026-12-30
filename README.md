@@ -46,3 +46,7 @@ git push -u origin main
 - Malala Yousafzai — Malala Fund site: https://malala.org/
 
 Notes: Schedules are simplified templates for personal planning inspired by the sources above. Always check the linked source if you want verbatim details.
+
+## Tool update
+
+Focus schedule search with Ctrl or Command K and clear filters with Escape.
